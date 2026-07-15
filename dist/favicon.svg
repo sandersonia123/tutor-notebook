@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#faf6f0"/>
+  <rect x="8" y="12" width="48" height="40" rx="2" fill="#fefcf8" stroke="#b8860b" stroke-width="1.5"/>
+  <line x1="12" y1="24" x2="52" y2="24" stroke="#e8e0d0" stroke-width="0.5"/>
+  <line x1="12" y1="32" x2="52" y2="32" stroke="#e8e0d0" stroke-width="0.5"/>
+  <line x1="12" y1="40" x2="52" y2="40" stroke="#e8e0d0" stroke-width="0.5"/>
+  <text x="32" y="20" text-anchor="middle" fill="#b8860b" font-size="8" font-family="serif">家教</text>
+  <text x="32" y="37" text-anchor="middle" fill="#8b4513" font-size="6" font-family="serif">笔记</text>
+  <circle cx="16" cy="18" r="1.5" fill="#b8860b"/>
+  <circle cx="48" cy="46" r="1.5" fill="#b8860b"/>
+</svg>
